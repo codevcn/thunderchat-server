@@ -13,7 +13,7 @@
       ]
     },
     "user": {
-      "target": "http://localhost:4002",
+      "target": "http://localhost:4001",
       "healthCheck": "/health",
       "timeout": 10000,
       "routes": [
@@ -40,7 +40,7 @@
       ]
     },
     "friendship": {
-      "target": "http://localhost:4003",
+      "target": "http://localhost:4001",
       "healthCheck": "/health",
       "timeout": 10000,
       "routes": [
@@ -64,6 +64,18 @@
         {
           "path": "/push-notification",
           "rewrite": { "^/": "/api/push-notification/" },
+          "changeOrigin": true
+        }
+      ]
+    },
+    "voice-assistant": {
+      "target": "http://localhost:4012",
+      "healthCheck": "/health",
+      "timeout": 10000,
+      "routes": [
+        {
+          "path": "/voice-assistant",
+          "rewrite": { "^/": "/api/voice-assistant/" },
           "changeOrigin": true
         }
       ]

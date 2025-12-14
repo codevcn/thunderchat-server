@@ -43,6 +43,9 @@
     },
     "notification": {
       "routes": [{ "path": "/push-notification" }]
+    },
+    "voice-assistant": {
+      "routes": [{ "path": "/voice-assistant" }]
     }
   }
 }
